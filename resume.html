@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karthicksiva G - Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f2f2f2;
+            font-family: "Times New Roman", serif;
+            color: #536071;
+            line-height: 1.35;
+        }
+
+        .resume {
+            width: 900px;
+            min-height: 1200px;
+            background: white;
+            margin: 20px auto;
+            padding: 65px 65px;
+        }
+
+        /* Header */
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            color: #124765;
+            font-size: 32px;
+            letter-spacing: 2px;
+            margin-bottom: 2px;
+        }
+
+        .header h3 {
+            color: #0784ae;
+            font-size: 17px;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .contact {
+            background: #f5f5f5;
+            padding: 5px;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .contact a {
+            color: #0784ae;
+            text-decoration: none;
+        }
+
+        /* Sections */
+
+        .section {
+            margin-top: 22px;
+        }
+
+        .section h2 {
+            color: #124765;
+            font-size: 22px;
+            font-weight: bold;
+            border-bottom: 1.5px solid #1595c0;
+            margin-bottom: 10px;
+            padding-bottom: 2px;
+        }
+
+        .section p {
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        /* Education */
+
+        .education {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 17px;
+        }
+
+        .education strong {
+            color: #344454;
+        }
+
+        .status {
+            font-style: italic;
+        }
+
+        /* Skills */
+
+        .skills {
+            display: grid;
+            grid-template-columns: 210px 1fr;
+            gap: 5px 15px;
+            font-size: 17px;
+        }
+
+        .skill-name {
+            color: #124765;
+            font-weight: bold;
+            padding: 8px 10px;
+        }
+
+        .skill-description {
+            text-align: justify;
+            padding-bottom: 5px;
+        }
+
+        /* AI Focus */
+
+        .ai-list {
+            padding-left: 22px;
+            font-size: 17px;
+        }
+
+        .ai-list li {
+            margin-bottom: 5px;
+            padding-left: 0;
+            text-align: justify;
+        }
+
+        .ai-list strong {
+            color: #344454;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 950px) {
+            .resume {
+                width: 95%;
+                padding: 35px 25px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .resume {
+                width: 100%;
+                margin: 0;
+                padding: 25px 18px;
+            }
+
+            .header h1 {
+                font-size: 25px;
+            }
+
+            .header h3 {
+                font-size: 14px;
+            }
+
+            .contact {
+                font-size: 13px;
+            }
+
+            .section h2 {
+                font-size: 19px;
+            }
+
+            .section p,
+            .skills,
+            .ai-list {
+                font-size: 15px;
+            }
+
+            .skills {
+                grid-template-columns: 125px 1fr;
+                gap: 5px;
+            }
+
+            .skill-name {
+                padding: 5px;
+            }
+
+            .education {
+                font-size: 15px;
+                gap: 10px;
+            }
+        }
+
+        /* Print / PDF */
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .resume {
+                width: 100%;
+                margin: 0;
+                padding: 35px 45px;
+                box-shadow: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="resume">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <h1>KARTHICKSIVA G</h1>
+
+            <h3>
+                B.E. COMPUTER SCIENCE STUDENT |
+                SOFTWARE & AI APPLICATIONS
+            </h3>
+
+            <div class="contact">
+                Sivaganga, Tamil Nadu, India
+                &nbsp; | &nbsp;
+                +91 9360467935
+                &nbsp; | &nbsp;
+
+                <a href="mailto:Karthicksiva238@gmail.com">
+                    Karthicksiva238@gmail.com
+                </a>
+
+                <br>
+
+                LinkedIn: Karthicksiva G
+            </div>
+
+        </header>
+
+
+        <!-- PROFESSIONAL SUMMARY -->
+
+        <section class="section">
+
+            <h2>PROFESSIONAL SUMMARY</h2>
+
+            <p>
+                B.E. Computer Science student at Mahendra Institute of
+                Technology (Autonomous), with a developing foundation
+                in Java, Python, SQL, and front-end web technologies.
+                Interested in designing and building practical digital
+                solutions that bring together software development,
+                responsive web interfaces, automation, and emerging
+                artificial intelligence capabilities. Has explored
+                dashboard-based applications and AI-assisted study
+                and utility workflows, and is building familiarity
+                with Google Cloud Gemini Enterprise application
+                concepts. Keen to strengthen programming fundamentals,
+                understand how modern AI services can be integrated
+                into applications, and contribute to software projects
+                that solve clear, real-world user problems.
+            </p>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section class="section">
+
+            <h2>EDUCATION</h2>
+
+            <div class="education">
+
+                <strong>B.E. Computer Science</strong>
+
+                <span class="status">Currently Studying</span>
+
+            </div>
+
+            <p>
+                Mahendra Institute of Technology (Autonomous),
+                Tamil Nadu
+            </p>
+
+        </section>
+
+
+        <!-- TECHNICAL SKILLS -->
+
+        <section class="section">
+
+            <h2>TECHNICAL SKILLS</h2>
+
+            <div class="skills">
+
+                <div class="skill-name">
+                    Programming Languages
+                </div>
+
+                <div class="skill-description">
+                    Java, Python, JavaScript, and SQL; developing
+                    the ability to apply programming fundamentals,
+                    logical problem-solving, and structured thinking
+                    when building academic and practical software
+                    applications.
+                </div>
+
+
+                <div class="skill-name">
+                    Web Development
+                </div>
+
+                <div class="skill-description">
+                    HTML5 and CSS3 for page structure and presentation,
+                    JavaScript for interactive behaviour, and
+                    responsive UI principles for creating clear
+                    layouts that work across different screen sizes.
+                </div>
+
+
+                <div class="skill-name">
+                    AI & Emerging Technology
+                </div>
+
+                <div class="skill-description">
+                    Interest in generative AI, AI-assisted workflows,
+                    prompt design, and the integration of AI
+                    capabilities into everyday software applications;
+                    currently developing knowledge in these areas.
+                </div>
+
+
+                <div class="skill-name">
+                    Cloud & Development Tools
+                </div>
+
+                <div class="skill-description">
+                    Git and Visual Studio Code for development
+                    workflows, along with introductory familiarity
+                    with Google Cloud and Gemini Enterprise
+                    application concepts.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI & FUTURE TECHNOLOGY -->
+
+        <section class="section">
+
+            <h2>AI & FUTURE TECHNOLOGY FOCUS</h2>
+
+            <ul class="ai-list">
+
+                <li>
+                    <strong>
+                        Generative AI and intelligent applications:
+                    </strong>
+                    Exploring how generative AI can help users access
+                    information, understand content, complete learning
+                    tasks, and interact with digital tools through
+                    natural-language instructions.
+                </li>
+
+
+                <li>
+                    <strong>
+                        AI application development:
+                    </strong>
+                    Interested in connecting AI-powered capabilities
+                    with familiar programming technologies such as
+                    Python, Java, and web interfaces to create useful,
+                    accessible application experiences.
+                </li>
+
+
+                <li>
+                    <strong>
+                        Prompt design and output evaluation:
+                    </strong>
+                    Developing an understanding of how clear prompts,
+                    relevant context, and careful review of generated
+                    responses can improve the usefulness and reliability
+                    of AI-assisted workflows.
+                </li>
+
+
+                <li>
+                    <strong>
+                        Responsible and human-centred AI:
+                    </strong>
+                    Interested in building applications that present
+                    information clearly, keep users in control, and use
+                    AI as a support for decision-making rather than
+                    treating generated output as automatically correct.
+                </li>
+
+
+                <li>
+                    <strong>
+                        Cloud-based AI concepts:
+                    </strong>
+                    Building familiarity with Google Cloud and Gemini
+                    Enterprise application concepts as a starting point
+                    for learning how cloud services can support modern
+                    AI-enabled solutions.
+                </li>
+
+            </ul>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
